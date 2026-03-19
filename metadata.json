@@ -1,0 +1,5 @@
+{
+  "name": "SolarPulse: Energy Dashboard",
+  "description": "Real-time solar vs grid energy monitoring dashboard with ThingSpeak integration.",
+  "requestFramePermissions": []
+}
